@@ -1,5 +1,16 @@
 # Changelog of `rescript-react-native`
 
+## Unreleased
+
+- Upgrade to `react-native@0.89`
+  - Breaking: remove `TextInput` `blurOnSubmit` (removed upstream, use `submitBehavior`)
+  - Breaking: remove `hasTVPreferredFocus` from `Button`, `TouchableOpacity` and `TouchableHighlight` (removed upstream, use `focusable`)
+  - Add `AppState.useAppState` hook
+  - Add `StatusBar.getVerticalBarEdgeIOS` / `useVerticalBarEdgeIOS` (`Nullable.t<[#leading | #trailing]>`)
+  - Add `AccessibilityInfo.isShowBordersEnabled` and the `#showBordersChanged` event (iOS)
+  - Add `Text` `lineBreak` (`#auto | #loose | #normal | #strict`) and `wordBreak` (`#normal | #"auto-phrase"`) props (Android 13+)
+  - Add `experimental_onSafeAreaInsetsChange` view prop with `Event.SafeAreaInsetsChangeEvent` (`{insets: Layout.insets}`)
+
 ## 0.88.0 - 2026-11-17
 
 - Upgrade to `react-native@0.88` and `react@19.3`
@@ -137,7 +148,6 @@
   - Nested records for local event payloads
   - W3C `PointerEvent` + `View.pointerEventProps` (also Text / Pressable / Image via View)
 
-
 ## 0.83.0 - 2026-04-23
 
 - upgrade to `@rescript/react@0.14.2` and `react@19.2` for `react-native@0.83`
@@ -174,11 +184,11 @@
 
 ## 0.77.4 - 2025-06-25
 
-- Fix ScrollView onContentSizeChange params [#837](https://github.com/rescript-react-native/rescript-react-native/pull/837) by @cknitt 
+- Fix ScrollView onContentSizeChange params [#837](https://github.com/rescript-react-native/rescript-react-native/pull/837) by @cknitt
 
 ## 0.77.3 - 2025-04-28
 
-- Add missing props for ScrollView [#834](https://github.com/rescript-react-native/rescript-react-native/pull/834) by @Freddy03h 
+- Add missing props for ScrollView [#834](https://github.com/rescript-react-native/rescript-react-native/pull/834) by @Freddy03h
   - `automaticallyAdjustKeyboardInsets`
   - `automaticallyAdjustsScrollIndicatorInsets`
   - `onScrollAnimationEnd`
@@ -191,13 +201,13 @@
 
 ## 0.77.2 - 2025-03-14
 
-- Add missing props for Image and Modal [#831](https://github.com/rescript-react-native/rescript-react-native/pull/831) by @namenu 
+- Add missing props for Image and Modal [#831](https://github.com/rescript-react-native/rescript-react-native/pull/831) by @namenu
   - add `resizeMultiplier` Image prop
   - add `backdropColor` and `navigationBarTranslucent` Modal props
 
 ## 0.77.1 - 2025-03-05
 
-- Use record for separatorComponentProps [#829](https://github.com/rescript-react-native/rescript-react-native/pull/829) by @cknitt 
+- Use record for separatorComponentProps [#829](https://github.com/rescript-react-native/rescript-react-native/pull/829) by @cknitt
 
 ## 0.77.0 - 2025-02-20
 
@@ -270,7 +280,7 @@
 - Add VirtualizedList `onStartReached` / `onStartReachedThreshold` props [d69aa1e](https://github.com/rescript-react-native/rescript-react-native/commit/d69aa1e) by [@MoOx](https://github.com/MoOx)
 - Add Appearance `setColorScheme` method [878f426](https://github.com/rescript-react-native/rescript-react-native/commit/878f426) by [@MoOx](https://github.com/MoOx)
 - Add Style `borderBlockColor` `borderBlockEndColor` `borderBlockStartCo… [a12bade](https://github.com/rescript-react-native/rescript-react-native/commit/a12bade) by [@MoOx](https://github.com/MoOx)
-- Add Style `borderEndEndRadius``borderEndStartRadius` `borderStartEndRadi… [66b5cbd](https://github.com/rescript-react-native/rescript-react-native/commit/66b5cbd) by [@MoOx](https://github.com/MoOx)
+- Add Style ` borderEndEndRadius``borderEndStartRadius ` `borderStartEndRadi… [66b5cbd](https://github.com/rescript-react-native/rescript-react-native/commit/66b5cbd) by [@MoOx](https://github.com/MoOx)
 - Add Style margin & padding CSS logical props [c91f345](https://github.com/rescript-react-native/rescript-react-native/commit/c91f345) by [@MoOx](https://github.com/MoOx)
 - Add various Android accessibility roles values [7057d79](https://github.com/rescript-react-native/rescript-react-native/commit/7057d79) by [@MoOx](https://github.com/MoOx)
 

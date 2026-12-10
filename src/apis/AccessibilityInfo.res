@@ -9,6 +9,7 @@ external addEventListener: @string
   | #reduceMotionChanged(bool => unit)
   | #screenReaderChanged(bool => unit)
   | #reduceTransparencyChanged(bool => unit)
+  | #showBordersChanged(bool => unit)
   | #highTextContrastChanged(bool => unit)
   | #darkerSystemColorsChanged(bool => unit)
   | #accessibilityServiceChanged(bool => unit)
@@ -43,6 +44,9 @@ external isReduceMotionEnabled: unit => promise<bool> = "isReduceMotionEnabled"
 external isReduceTransparencyEnabled: unit => promise<bool> = "isReduceTransparencyEnabled"
 
 @scope("AccessibilityInfo") @module("react-native")
+external isShowBordersEnabled: unit => promise<bool> = "isShowBordersEnabled"
+
+@scope("AccessibilityInfo") @module("react-native")
 external isScreenReaderEnabled: unit => promise<bool> = "isScreenReaderEnabled"
 
 @scope("AccessibilityInfo") @module("react-native")
@@ -67,10 +71,8 @@ type accessibilityEventTypes = [
 ]
 
 @scope("AccessibilityInfo") @module("react-native")
-external sendAccessibilityEvent: (
-  DOMAPI.element<'nativeElement>,
-  accessibilityEventTypes,
-) => unit = "sendAccessibilityEvent"
+external sendAccessibilityEvent: (DOMAPI.element<'nativeElement>, accessibilityEventTypes) => unit =
+  "sendAccessibilityEvent"
 
 @scope("AccessibilityInfo") @module("react-native")
 external prefersCrossFadeTransitions: unit => promise<bool> = "prefersCrossFadeTransitions"

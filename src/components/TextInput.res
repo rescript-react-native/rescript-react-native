@@ -299,7 +299,6 @@ type props = {
   autoComplete?: autoComplete,
   autoCorrect?: bool,
   autoFocus?: bool,
-  @deprecated("Use `submitBehavior` instead.") blurOnSubmit?: bool,
   submitBehavior?: submitBehavior,
   caretHidden?: bool,
   clearButtonMode?: clearButtonMode,

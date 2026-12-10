@@ -19,7 +19,6 @@ type props = {
   color?: Color.t,
   disabled?: bool,
   importantForAccessibility?: Accessibility.importantForAccessibility,
-  @deprecated("Use `focusable` instead.") hasTVPreferredFocus?: bool,
   nextFocusDown?: int,
   nextFocusForward?: int,
   nextFocusLeft?: int,

@@ -33,6 +33,12 @@ type dynamicTypeRamp = [
 
 type textBreakStrategy = [#simple | #highQuality | #balanced]
 
+// CSS `line-break` (Android 13+)
+type lineBreak = [#auto | #loose | #normal | #strict]
+
+// CSS `word-break` (Android 13+)
+type wordBreak = [#normal | #"auto-phrase"]
+
 type lineBreakStrategyIOS = [
   | #none
   | #standard
@@ -62,6 +68,7 @@ type props = {
   disabled?: bool,
   dynamicTypeRamp?: dynamicTypeRamp,
   ellipsizeMode?: ellipsizeMode,
+  lineBreak?: lineBreak,
   lineBreakStrategyIOS?: lineBreakStrategyIOS,
   maxFontSizeMultiplier?: int,
   minimumFontScale?: float,
@@ -76,6 +83,7 @@ type props = {
   selectionColor?: Color.t,
   suppressHighlighting?: bool,
   textBreakStrategy?: textBreakStrategy,
+  wordBreak?: wordBreak,
 }
 
 @module("react-native")

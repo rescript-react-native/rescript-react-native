@@ -136,6 +136,7 @@ type corePropsWithoutChildren = {
   nativeID?: string,
   id?: string,
   needsOffscreenAlphaCompositing?: bool,
+  experimental_onSafeAreaInsetsChange?: Event.safeAreaInsetsChangeEvent => unit,
   onLayout?: Event.layoutEvent => unit,
   pointerEvents?: pointerEvents,
   removeClippedSubviews?: bool,
