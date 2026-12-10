@@ -127,8 +127,12 @@ type androidProps = {
   importantForAccessibility?: importantForAccessibility,
 }
 
+// react-native-web
+type webProps = {@as("aria-description") ariaDescription?: string}
+
 type viewProps = {
   ...props,
   ...iosProps,
   ...androidProps,
+  ...webProps,
 }

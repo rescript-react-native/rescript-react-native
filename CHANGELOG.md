@@ -11,6 +11,10 @@
   - Add `Text` `lineBreak` (`#auto | #loose | #normal | #strict`) and `wordBreak` (`#normal | #"auto-phrase"`) props (Android 13+)
   - Add `experimental_onSafeAreaInsetsChange` view prop with `Event.SafeAreaInsetsChangeEvent` (`{insets: Layout.insets}`)
   - Add `Global.structuredClone` and `Global.DOMException` (`make`, `name`, `message`, `code`, `fromJsExn` to recognize a caught exception, `throw`), now global Web APIs
+- `react-native-web@0.22` props
+  - Add `title` web attribute to views (`View.webSharedProps`: `View`, `Text`, `Image`, `ScrollView`…) and `Touchable*`
+  - Add `type_` (`Web.buttonType`: `#button | #reset | #submit`, rendered as `type`) to `Pressable`, `Button` and `Touchable*`
+  - Add `ariaDescription` (`aria-description`) accessibility prop
 
 ## 0.88.0 - 2026-11-17
 

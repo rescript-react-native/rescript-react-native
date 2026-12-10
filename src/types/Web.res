@@ -28,3 +28,6 @@ type hrefAttrs = {
   rel?: rel,
   target?: target,
 }
+
+// `type` attribute of the rendered button element (react-native-web)
+type buttonType = [#button | #reset | #submit]

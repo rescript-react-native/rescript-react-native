@@ -28,6 +28,8 @@ type props = {
   onPress?: Event.pressEvent => unit,
   testID?: string,
   title: string,
+  // react-native-web
+  @as("type") type_?: Web.buttonType,
   touchSoundDisabled?: bool,
 }
 

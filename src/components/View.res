@@ -122,8 +122,12 @@ type webMouseForwardedProps = {
   onMouseUp?: ReactEvent.Mouse.t => unit,
 }
 
+// react-native-web
+type webSharedProps = {title?: string}
+
 // Typed for react-native-web: these handlers receive React DOM events (`ReactEvent.*`)
 type webProps = {
+  ...webSharedProps,
   ...webLinkProps,
   ...webClickProps,
   ...webFocusProps,

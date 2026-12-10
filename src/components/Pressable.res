@@ -28,6 +28,7 @@ type webProps = {
   ...View.webMouseForwardedProps,
   onHoverIn?: ReactEvent.Mouse.t => unit,
   onHoverOut?: ReactEvent.Mouse.t => unit,
+  @as("type") type_?: Web.buttonType,
 }
 
 type props = {
