@@ -286,6 +286,7 @@ type props = {
   ...View.accessibilityProps,
   ...View.iosProps,
   ...View.androidProps,
+  ...View.webSharedProps,
   ...View.webLinkProps,
   ...View.webClickProps,
   // don't use View.webFocusProps because TextInput
@@ -293,6 +294,9 @@ type props = {
   ...View.webKeyboardProps,
   ...View.webMouseForwardedProps,
   ...View.coreProps,
+  // react-native-web
+  dir?: Web.dir,
+  disabled?: bool,
   //
   allowFontScaling?: bool,
   autoCapitalize?: autoCapitalize,

@@ -101,6 +101,8 @@ type imageProps = {
   blurRadius?: float,
   capInsets?: Rect.t,
   crossOrigin?: crossOrigin,
+  // react-native-web
+  draggable?: bool,
   height?: float,
   onError?: errorEvent => unit,
   onLoad?: imageLoadEvent => unit,

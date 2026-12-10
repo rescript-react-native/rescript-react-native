@@ -122,8 +122,18 @@ type webMouseForwardedProps = {
   onMouseUp?: ReactEvent.Mouse.t => unit,
 }
 
-// react-native-web
-type webSharedProps = {title?: string}
+// react-native-web, also on `Text`, `TextInput` and `Pressable`
+type webSharedProps = {
+  title?: string,
+  // `data-*` attributes
+  dataSet?: dict<string>,
+  lang?: string,
+  onAuxClick?: ReactEvent.Mouse.t => unit,
+  onWheel?: ReactEvent.Wheel.t => unit,
+}
+
+// react-native-web (`Text` and `TextInput` also accept `#auto`)
+type webDirProps = {dir?: [#ltr | #rtl]}
 
 // Typed for react-native-web: these handlers receive React DOM events (`ReactEvent.*`)
 type webProps = {
@@ -163,6 +173,7 @@ type viewPropsWithoutChildren = {
   ...iosProps,
   ...androidProps,
   ...webProps,
+  ...webDirProps,
   ...corePropsWithoutChildren,
 }
 

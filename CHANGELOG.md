@@ -12,9 +12,14 @@
   - Add `experimental_onSafeAreaInsetsChange` view prop with `Event.SafeAreaInsetsChangeEvent` (`{insets: Layout.insets}`)
   - Add `Global.structuredClone` and `Global.DOMException` (`make`, `name`, `message`, `code`, `fromJsExn` to recognize a caught exception, `throw`), now global Web APIs
 - `react-native-web@0.22` props
-  - Add `title` web attribute to views (`View.webSharedProps`: `View`, `Text`, `Image`, `ScrollView`…) and `Touchable*`
+  - Add `title` web attribute to views (`View.webSharedProps`: `View`, `Text`, `Image`, `ScrollView`…), `TextInput`, `Pressable` and `Touchable*`
   - Add `type_` (`Web.buttonType`: `#button | #reset | #submit`, rendered as `type`) to `Pressable`, `Button` and `Touchable*`
-  - Add `ariaDescription` (`aria-description`) accessibility prop
+  - Add `ariaDescription` (`aria-description`) and the other web `aria-*` props to `Accessibility.viewProps` (`ariaDescribedby`, `ariaControls`, `ariaCurrent`, `ariaHaspopup`, `ariaInvalid`, `ariaPressed`, `ariaRequired`, `ariaSort`, `ariaRowindex`…) and `inert`
+  - Fix: `Text` `ariaLevel` is rendered as `aria-level` (was `ariaLevel`), and is available on all views
+  - Add `dataSet` (`data-*` attributes), `lang`, `onAuxClick` and `onWheel` to views, `Text`, `TextInput` and `Pressable` (`View.webSharedProps`)
+  - Add `dir`: `#ltr | #rtl` on views and `Pressable`, `Web.dir` (with `#auto`) on `Text` and `TextInput`
+  - Add `TextInput` `disabled`, `Image` `draggable`, `Pressable` `delayPressIn` / `delayPressOut`
+  - Add web roles rendered as HTML elements to `Role.t`: `#blockquote`, `#code`, `#deletion`, `#emphasis`, `#insertion`, `#label`, `#paragraph`, `#strong`
 
 ## 0.88.0 - 2026-11-17
 

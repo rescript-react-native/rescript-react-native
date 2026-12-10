@@ -63,7 +63,6 @@ type props = {
   adjustsFontSizeToFit?: bool,
   allowFontScaling?: bool,
   android_hyphenationFrequency?: android_hyphenationFrequency,
-  ariaLevel?: int,
   dataDetectorType?: dataDetectorType,
   disabled?: bool,
   dynamicTypeRamp?: dynamicTypeRamp,
@@ -83,6 +82,8 @@ type props = {
   selectionColor?: Color.t,
   suppressHighlighting?: bool,
   textBreakStrategy?: textBreakStrategy,
+  // react-native-web
+  dir?: Web.dir,
   wordBreak?: wordBreak,
 }
 

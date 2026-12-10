@@ -20,6 +20,8 @@ type interactionState = {
 }
 
 type webProps = {
+  ...View.webSharedProps,
+  ...View.webDirProps,
   ...View.webLinkProps,
   ...View.webClickProps,
   // don't use View.webFocusProps because TextInput
@@ -29,6 +31,8 @@ type webProps = {
   onHoverIn?: ReactEvent.Mouse.t => unit,
   onHoverOut?: ReactEvent.Mouse.t => unit,
   @as("type") type_?: Web.buttonType,
+  delayPressIn?: int,
+  delayPressOut?: int,
 }
 
 type props = {

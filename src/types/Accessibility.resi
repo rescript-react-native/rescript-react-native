@@ -1,3 +1,24 @@
+// react-native-web
+// declared before `checked` so that a bare `True` / `False` is still a `checked`
+@unboxed
+type ariaCurrent =
+  | @as(false) False
+  | @as(true) True
+  | @as("page") Page
+  | @as("step") Step
+  | @as("location") Location
+  | @as("date") Date
+  | @as("time") Time
+
+@unboxed
+type ariaHaspopup =
+  | @as(false) False
+  | @as("dialog") Dialog
+  | @as("grid") Grid
+  | @as("listbox") Listbox
+  | @as("menu") Menu
+  | @as("tree") Tree
+
 @unboxed
 type checked =
   | @as(false) False
@@ -127,8 +148,48 @@ type androidProps = {
   importantForAccessibility?: importantForAccessibility,
 }
 
+type ariaAutocomplete = [#none | #list | #inline | #both]
+
+type ariaOrientation = [#horizontal | #vertical]
+
+type ariaSort = [#ascending | #descending | #none | #other]
+
 // react-native-web
-type webProps = {@as("aria-description") ariaDescription?: string}
+type webProps = {
+  @as("aria-activedescendant") ariaActivedescendant?: string,
+  @as("aria-atomic") ariaAtomic?: bool,
+  @as("aria-autocomplete") ariaAutocomplete?: ariaAutocomplete,
+  @as("aria-colcount") ariaColcount?: int,
+  @as("aria-colindex") ariaColindex?: int,
+  @as("aria-colspan") ariaColspan?: int,
+  @as("aria-controls") ariaControls?: string,
+  @as("aria-current") ariaCurrent?: ariaCurrent,
+  @as("aria-describedby") ariaDescribedby?: string,
+  @as("aria-description") ariaDescription?: string,
+  @as("aria-details") ariaDetails?: string,
+  @as("aria-errormessage") ariaErrormessage?: string,
+  @as("aria-flowto") ariaFlowto?: string,
+  @as("aria-haspopup") ariaHaspopup?: ariaHaspopup,
+  @as("aria-invalid") ariaInvalid?: bool,
+  @as("aria-keyshortcuts") ariaKeyshortcuts?: string,
+  @as("aria-level") ariaLevel?: int,
+  @as("aria-multiline") ariaMultiline?: bool,
+  @as("aria-multiselectable") ariaMultiselectable?: bool,
+  @as("aria-orientation") ariaOrientation?: ariaOrientation,
+  @as("aria-owns") ariaOwns?: string,
+  @as("aria-placeholder") ariaPlaceholder?: string,
+  @as("aria-posinset") ariaPosinset?: int,
+  @as("aria-pressed") ariaPressed?: checked,
+  @as("aria-readonly") ariaReadonly?: bool,
+  @as("aria-required") ariaRequired?: bool,
+  @as("aria-roledescription") ariaRoledescription?: string,
+  @as("aria-rowcount") ariaRowcount?: int,
+  @as("aria-rowindex") ariaRowindex?: int,
+  @as("aria-rowspan") ariaRowspan?: int,
+  @as("aria-setsize") ariaSetsize?: int,
+  @as("aria-sort") ariaSort?: ariaSort,
+  inert?: bool,
+}
 
 type viewProps = {
   ...props,
