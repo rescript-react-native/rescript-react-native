@@ -1,6 +1,6 @@
 # Changelog of `rescript-react-native`
 
-## Unreleased
+## 0.89.0 - 2026-12-10
 
 - Upgrade to `react-native@0.89`
   - Breaking: remove `TextInput` `blurOnSubmit` (removed upstream, use `submitBehavior`)
