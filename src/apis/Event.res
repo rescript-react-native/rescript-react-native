@@ -149,6 +149,12 @@ module LayoutEvent = {
   include SyntheticEvent({type _payload = payload})
 }
 
+module SafeAreaInsetsChangeEvent = {
+  type payload = {insets: Layout.insets}
+
+  include SyntheticEvent({type _payload = payload})
+}
+
 module TextLayoutEvent = {
   type payload = {
     lines: array<
@@ -262,6 +268,7 @@ type blurEvent = BlurEvent.t
 type focusEvent = FocusEvent.t
 type layoutEvent = LayoutEvent.t
 type pressEvent = PressEvent.t
+type safeAreaInsetsChangeEvent = SafeAreaInsetsChangeEvent.t
 type scrollEvent = ScrollEvent.t
 type switchChangeEvent = SwitchChangeEvent.t
 type targetEvent = TargetEvent.t

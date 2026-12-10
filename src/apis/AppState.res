@@ -14,3 +14,7 @@ external addEventListener: @string
   | #blur(unit => unit)
   | #memoryWarning(unit => unit)
 ] => EventSubscription.t = "addEventListener"
+
+// re-renders when the app state changes
+@module("react-native")
+external useAppState: unit => t = "useAppState"

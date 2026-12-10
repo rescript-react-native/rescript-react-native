@@ -13,7 +13,7 @@ type props = {
   refreshing: bool,
   size?: [#default | #large],
   tintColor?: Color.t,
-  title?: string,
+  // `title?: string` (iOS) comes from `View.viewProps` (also the web `title` attribute)
   titleColor?: Color.t,
 }
 

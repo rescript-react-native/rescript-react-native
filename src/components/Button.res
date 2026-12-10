@@ -19,7 +19,6 @@ type props = {
   color?: Color.t,
   disabled?: bool,
   importantForAccessibility?: Accessibility.importantForAccessibility,
-  @deprecated("Use `focusable` instead.") hasTVPreferredFocus?: bool,
   nextFocusDown?: int,
   nextFocusForward?: int,
   nextFocusLeft?: int,
@@ -29,6 +28,8 @@ type props = {
   onPress?: Event.pressEvent => unit,
   testID?: string,
   title: string,
+  // react-native-web
+  @as("type") type_?: Web.buttonType,
   touchSoundDisabled?: bool,
 }
 

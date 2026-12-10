@@ -21,6 +21,9 @@ type coreProps = {
   testID?: string,
   touchSoundDisabled?: bool,
   children?: React.element,
+  // react-native-web
+  title?: string,
+  @as("type") type_?: Web.buttonType,
 }
 
 type props = {

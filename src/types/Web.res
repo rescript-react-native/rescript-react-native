@@ -28,3 +28,9 @@ type hrefAttrs = {
   rel?: rel,
   target?: target,
 }
+
+// `type` attribute of the rendered button element (react-native-web)
+type buttonType = [#button | #reset | #submit]
+
+// `dir` attribute (react-native-web), `#auto` only on `Text` and `TextInput`
+type dir = [#auto | #ltr | #rtl]

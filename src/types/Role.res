@@ -73,4 +73,13 @@ type t = [
   | #treeitem
   | #viewgroup
   | #webview
+  | // react-native-web: rendered as the matching HTML element
+  #blockquote
+  | #code
+  | #deletion
+  | #emphasis
+  | #insertion
+  | #label
+  | #paragraph
+  | #strong
 ]

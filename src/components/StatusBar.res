@@ -39,3 +39,12 @@ external popStackEntry: stackEntry => unit = "popStackEntry"
 
 @module("react-native") @scope("StatusBar")
 external replaceStackEntry: (stackEntry, props) => stackEntry = "replaceStackEntry"
+
+// edge of the vertical status bar (iOS), `null` when the status bar is horizontal
+type verticalBarEdgeIOS = [#leading | #trailing]
+
+@scope("StatusBar") @module("react-native")
+external getVerticalBarEdgeIOS: unit => Nullable.t<verticalBarEdgeIOS> = "getVerticalBarEdgeIOS"
+
+@module("react-native")
+external useVerticalBarEdgeIOS: unit => Nullable.t<verticalBarEdgeIOS> = "useVerticalBarEdgeIOS"

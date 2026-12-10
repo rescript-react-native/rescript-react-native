@@ -19,6 +19,8 @@ let FocusEvent = {};
 
 let LayoutEvent = {};
 
+let SafeAreaInsetsChangeEvent = {};
+
 let TextLayoutEvent = {};
 
 let PressEvent = {};
@@ -39,6 +41,7 @@ export {
   BlurEvent,
   FocusEvent,
   LayoutEvent,
+  SafeAreaInsetsChangeEvent,
   TextLayoutEvent,
   PressEvent,
   ScrollEvent,
