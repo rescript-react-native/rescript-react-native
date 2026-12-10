@@ -10,6 +10,7 @@
   - Add `AccessibilityInfo.isShowBordersEnabled` and the `#showBordersChanged` event (iOS)
   - Add `Text` `lineBreak` (`#auto | #loose | #normal | #strict`) and `wordBreak` (`#normal | #"auto-phrase"`) props (Android 13+)
   - Add `experimental_onSafeAreaInsetsChange` view prop with `Event.SafeAreaInsetsChangeEvent` (`{insets: Layout.insets}`)
+  - Add `Global.structuredClone` and `Global.DOMException` (`make`, `name`, `message`, `code`, `fromJsExn` to recognize a caught exception, `throw`), now global Web APIs
 
 ## 0.88.0 - 2026-11-17
 

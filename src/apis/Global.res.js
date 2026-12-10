@@ -1,1 +1,20 @@
-/* This output is empty. Its source's type definitions, externals and/or unused code got optimized away. */
+
+
+
+let isDOMException = (value => value instanceof globalThis.DOMException);
+
+function fromJsExn(e) {
+  if (isDOMException(e)) {
+    return e;
+  }
+}
+
+let DOMException = {
+  isDOMException: isDOMException,
+  fromJsExn: fromJsExn
+};
+
+export {
+  DOMException,
+}
+/* No side effect */
